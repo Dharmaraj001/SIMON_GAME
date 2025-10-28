@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1 class="title"> <span class="music-icon" id="musicIcon">🔊</span> Simon Memory Challenge 🎮</h1>
+        <h2 class="subtitle">Press any key or tap anywhere to start</h2>
+    </header>
+
+    <main>
+        <div class="btn-container" onclick>
+            <div class="row">
+                <button class="btn red" id="red" aria-label="Red button"></button>
+                <button class="btn yellow" id="yellow" aria-label="Yellow button"></button>
+            </div>
+            <div class="row">
+                <button class="btn green" id="green" aria-label="Green button"></button>
+                <button class="btn purple" id="purple" aria-label="Purple button"></button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p class="instructions">
+            Follow the sequence of colors. Each round gets faster and trickier!
+        </p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
